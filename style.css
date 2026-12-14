@@ -1,0 +1,226 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #751018, #240509 55%, #050505);
+    font-family: Arial, sans-serif;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    z-index: 2;
+}
+
+.card {
+    background: rgba(15, 15, 15, 0.96);
+
+    border: 2px solid #e50914;
+    border-radius: 25px;
+
+    padding: 35px 25px;
+    text-align: center;
+
+    box-shadow: 0 0 35px #e5091460;
+
+    animation: aparecer 1s ease;
+}
+
+.spider {
+    font-size: 65px;
+    margin-bottom: 15px;
+    animation: flotar 2s infinite ease-in-out;
+}
+
+h1 {
+    color: #ff303b;
+    margin-bottom: 15px;
+    font-size: 29px;
+}
+
+h2 {
+    color: #ff555d;
+    margin: 20px 0;
+}
+
+p {
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    color: #ddd;
+}
+
+.web {
+    font-size: 40px;
+    margin: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 16px;
+
+    border-radius: 12px;
+    border: 1px solid #e50914;
+
+    background: #222;
+    color: white;
+
+    font-size: 17px;
+    text-align: center;
+
+    margin: 20px 0 10px;
+    outline: none;
+}
+
+input:focus {
+    box-shadow: 0 0 15px #e50914;
+}
+
+.hint {
+    color: #ffb6bd;
+    font-size: 13px;
+    font-style: italic;
+    margin: 5px 0 18px;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: linear-gradient(90deg, #e50914, #8b0000);
+
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 20px #ff303b;
+}
+
+#error {
+    color: #ff555d;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.hidden {
+    display: none;
+}
+
+.heart {
+    font-size: 70px;
+    margin: 20px;
+
+    animation: latido 1s infinite;
+}
+
+.message {
+    font-size: 16px;
+    color: #eee;
+    line-height: 1.8;
+}
+
+.letter {
+    margin-top: 30px;
+    padding: 25px 20px;
+
+    background: linear-gradient(145deg, #300b10, #170609);
+
+    border: 1px solid #e50914;
+    border-radius: 18px;
+
+    animation: aparecer 1s ease;
+}
+
+.letter p {
+    text-align: left;
+    color: #f5eaea;
+    font-size: 15px;
+}
+
+.final-heart {
+    font-size: 40px;
+    margin: 20px;
+}
+
+.signature {
+    color: #ff9ba3;
+    font-style: italic;
+    text-align: center !important;
+}
+
+small {
+    color: #aaa;
+    display: block;
+    margin-top: 20px;
+}
+
+@keyframes latido {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+@keyframes flotar {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 400px) {
+    .card {
+        padding: 28px 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+}
